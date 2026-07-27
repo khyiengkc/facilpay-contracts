@@ -1,5 +1,7 @@
 import re
 
+import utils.transport
+import utils.session
 def refactor():
     with open("contracts/payment/src/lib.rs", "r") as f:
         content = f.read()
